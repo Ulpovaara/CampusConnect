@@ -33,6 +33,7 @@ color-scheme: light;
     font-family: var(--font-body);
     background-color: var(--color-background);
     color: var(--color-text);
+   
     
   }
  
@@ -63,7 +64,7 @@ h3 {margin-bottom:0px}
 
 h2 {font-size: 1.2rem;}
 
-main {padding: 1em 10px 40px 10px}
+main {padding: 1em 10px 40px 10px; }
 
 footer {background-color: var(--color-background-secondary);
   height: 50px;
@@ -75,6 +76,7 @@ display: flex;
   padding:5px 0px 0px  0px; 
   color:var(--color-text-secondary);
 & a {flex:1; text-decoration: none; color:var(--color-text-secondary)}
+
 }
 
   /* -------------------
@@ -177,6 +179,7 @@ alisivujen headerit
      Responsiivisuus 
   ------------------- */
   @media (min-width: 600px) {
+    
     .dashboard {
       flex-direction: row;
       gap: 1rem;
@@ -189,4 +192,15 @@ alisivujen headerit
     .events {
       flex: 1;
     }
+   
+ 
+   @media (min-width: 800px) {
+    body {width: 800px; margin:auto}
+      
+  footer {position: fixed;
+    bottom: 0;       
+    left: 50%;        
+    transform: translateX(-50%); 
+    
+    width: 800px;  }
   }
