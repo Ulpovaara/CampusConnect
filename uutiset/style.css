@@ -12,7 +12,8 @@
 body {margin:0;
        color:var(--color-text);
       background-color:var(--color-background);
-      font-family: 'Roboto',sans-serif;}
+      font-family: 'Roboto',sans-serif;
+  }
 /*
 
 header  a {font-size: 3em;
@@ -72,8 +73,25 @@ footer {background-color:var(--color-primary);
             position:fixed;
             bottom:0px;
 
-          padding:5px 0px 0px 0px; }
+          padding:5px 0px 0px 0px; 
+        }
  footer a {flex:1; color:var(--color-text-secondary);
            text-decoration: none;}
 
+
+  /* -------------------
+     Responsiivisuus 
+  ------------------- */
+   
+ 
+   @media (min-width: 800px) {
+    body {width: 800px; margin:auto}
+      
+  footer {position: fixed;
+    bottom: 0;       
+    left: 50%;        
+    transform: translateX(-50%); 
+    
+    width: 800px;  }
+  }
 
